@@ -1,0 +1,18 @@
+# download scratch / output
+dl/
+*.mp3
+*.part
+*.ytdl
+_失败清单.csv
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
