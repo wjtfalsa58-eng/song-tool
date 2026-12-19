@@ -1,0 +1,3 @@
+yt-dlp>=2024.1.1
+# 可选：繁体歌名转简体后再搜一轮。不装也能运行。
+# opencc-python-reimplemented
